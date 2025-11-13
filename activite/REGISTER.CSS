@@ -1,0 +1,94 @@
+/* Reset global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+/* Fond général */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e0f7ff; 
+}
+
+.container {
+  background-color: #fff;
+  padding: 40px 30px;
+  border-radius: 25px;
+  box-shadow: 0 12px 25px rgba(0,191,255,0.2);
+  width: 350px;
+  text-align: center;
+  border: 3px dashed #00bfff;
+}
+
+/* Titre */
+.container h2 {
+  margin-bottom: 25px;
+  color: #00bfff;
+  font-size: 30px;
+  font-weight: bold;
+  text-shadow: 1px 1px #a0e0ff;
+}
+
+/* Champs du formulaire (nom, email, mot de passe) */
+input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #a0e0ff;
+  border-radius: 15px;
+  outline: none;
+  font-size: 16px;
+  transition: 0.3s;
+  margin-bottom: 20px;
+}
+
+/* Focus identique pour tous les inputs */
+input:focus {
+  border-color: #00bfff;
+  box-shadow: 0 0 8px rgba(0,191,255,0.3);
+}
+
+/* Bouton commun */
+.btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #00bfff;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #33cfff;
+  transform: scale(1.05);
+}
+
+/* Petit texte sous le formulaire */
+.small {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.small a {
+  color: #00bfff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.small a:hover {
+  text-decoration: underline;
+}
+
+/* Message d'erreur */
+p[style*="color:red"] {
+  margin-bottom: 15px;
+  font-weight: bold;
+  color: #0077cc;
+}

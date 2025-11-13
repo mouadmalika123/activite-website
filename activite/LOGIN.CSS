@@ -1,0 +1,97 @@
+/* styles.css */
+
+/* Reset rapide */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Fond général */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg,  #e0f7ff, #e0f7ff);
+}
+
+/* Conteneur de connexion */
+.container {
+  background-color: #ffffff;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  width: 350px;
+  text-align: center;
+}
+
+/* Titre */
+.container h2 {
+  margin-bottom: 25px;
+  color:  #00bfff;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Form rows */
+.form-row {
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid  #00bfff;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+  border-color:  #00bfff;
+  box-shadow: 0 0 5px rgba(255,77,166,0.5);
+}
+
+/* Bouton */
+.btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #00bfff;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #00bfff;
+}
+
+/* Petit texte */
+.small {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.small a {
+  color:  #00bfff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.small a:hover {
+  text-decoration: underline;
+}
+
+/* Message d'erreur */
+p[style*="color:red"] {
+  margin-bottom: 15px;
+  font-weight: bold;
+}

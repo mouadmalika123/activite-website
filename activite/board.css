@@ -1,0 +1,67 @@
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f8ff; 
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+h2 {
+    color: #00bfff;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #00bfff;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #007acc;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+.activity {
+    background-color: #e6f7ff;
+    border-left: 4px solid #00bfff;
+    padding: 15px 20px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.activity:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 191, 255, 0.3);
+}
+
+.activity strong {
+    font-size: 1.1em;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.activity .small {
+    font-size: 0.9em;
+    color: #555;
+}
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #00bfff;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #0099cc;
+}

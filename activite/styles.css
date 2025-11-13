@@ -1,0 +1,214 @@
+/* 🌍 القواعد العامة */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f8f7;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 🔹 الرأس (Header) */
+header {
+  background: linear-gradient(90deg, #2bb673, #1e90ff);
+  color: white;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: 500;
+  transition: opacity 0.3s;
+}
+
+nav a:hover {
+  opacity: 0.8;
+}
+
+/* 🟢 قسم الأنشطة */
+.activities {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 40px 20px;
+}
+
+/* 💳 بطاقة النشاط */
+.card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+  max-width: 300px;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 16px;
+}
+
+.card-title {
+  color: #1e90ff;
+  font-size: 1.2rem;
+  margin-bottom: 6px;
+}
+
+.card-meta {
+  color: #2bb673;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.card-desc {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.card button {
+  background: linear-gradient(90deg, #2bb673, #1e90ff);
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  margin-top: 12px;
+  transition: opacity 0.3s;
+}
+
+.card button:hover {
+  opacity: 0.8;
+}
+
+/* 🧾 النماذج */
+form {
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  max-width: 400px;
+  margin: 30px auto;
+}
+
+form h2 {
+  color: #2bb673;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+input:focus, textarea:focus {
+  border-color: #1e90ff;
+  outline: none;
+}
+
+button.submit-btn {
+  background: linear-gradient(90deg, #1e90ff, #2bb673);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 100%;
+  transition: opacity 0.3s;
+}
+
+button.submit-btn:hover {
+  opacity: 0.85;
+}
+
+/* 📊 لوحة القيادة (Dashboard) */
+.dashboard {
+  padding: 30px;
+}
+
+.dashboard h2 {
+  color: #1e90ff;
+  margin-bottom: 15px;
+}
+
+.stat-box {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.stat-box h3 {
+  color: #2bb673;
+  font-size: 1.8rem;
+}
+
+.stat-box p {
+  color: #666;
+}
+
+/* 🔻 الفوتر */
+footer {
+  background: linear-gradient(90deg, #2bb673, #1e90ff);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .activities {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  form {
+    width: 90%;
+  }
+}
